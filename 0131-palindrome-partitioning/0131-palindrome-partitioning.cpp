@@ -25,7 +25,6 @@ public:
     vector<vector<string>> partition(string s) {
         int n = s.length();
         vector<string> temp;
-        bool found = true;
         solve(s,0, temp, n);
         return result;
     }
