@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0006-zigzag-conversion](https://github.com/gokul0410/Leetcode-DSA/tree/master/0006-zigzag-conversion) |
 | [0008-string-to-integer-atoi](https://github.com/gokul0410/Leetcode-DSA/tree/master/0008-string-to-integer-atoi) |
 | [0032-longest-valid-parentheses](https://github.com/gokul0410/Leetcode-DSA/tree/master/0032-longest-valid-parentheses) |
+| [0038-count-and-say](https://github.com/gokul0410/Leetcode-DSA/tree/master/0038-count-and-say) |
 | [0065-valid-number](https://github.com/gokul0410/Leetcode-DSA/tree/master/0065-valid-number) |
 | [0076-minimum-window-substring](https://github.com/gokul0410/Leetcode-DSA/tree/master/0076-minimum-window-substring) |
 | [0131-palindrome-partitioning](https://github.com/gokul0410/Leetcode-DSA/tree/master/0131-palindrome-partitioning) |
