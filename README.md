@@ -231,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/gokul0410/Leetcode-DSA/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0210-course-schedule-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/gokul0410/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [0672-bulb-switcher-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/gokul0410/Leetcode-DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/gokul0410/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/gokul0410/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance](https://github.com/gokul0410/Leetcode-DSA/tree/master/1334-find-the-city-with-the-smallest-number-of-neighbors-at-a-threshold-distance) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/gokul0410/Leetcode-DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2976-minimum-cost-to-convert-string-i](https://github.com/gokul0410/Leetcode-DSA/tree/master/2976-minimum-cost-to-convert-string-i) |
@@ -303,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/gokul0410/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/gokul0410/Leetcode-DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
@@ -445,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0113-path-sum-ii) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/gokul0410/Leetcode-DSA/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0210-course-schedule-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0210-course-schedule-ii) |
+| [0310-minimum-height-trees](https://github.com/gokul0410/Leetcode-DSA/tree/master/0310-minimum-height-trees) |
 | [0589-n-ary-tree-preorder-traversal](https://github.com/gokul0410/Leetcode-DSA/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0672-bulb-switcher-ii](https://github.com/gokul0410/Leetcode-DSA/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/gokul0410/Leetcode-DSA/tree/master/1254-number-of-closed-islands) |
